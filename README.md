@@ -2,16 +2,18 @@
 
 I'm **Sphaela** 
 
-I'm a EE student in Japan.
+I'm an EE student in Japan.
 I work on projects here as side hassles.
 
 My projects use help from LLM(who doesn't?)
 
 Programming Language wise I know Python and C pretty well.
-Everything else is largely wrote by AI.
+Everything else is largely written by AI.
 
 Due to time zone and day job, I may not be able to respond to you in time. 
 Thank you for your understanding and thank you for reading this.
+
+You can find me with the same handle on Discord and Twitter. 
 
 <!--
 **JGSphaela/jgsphaela** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
